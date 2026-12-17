@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="100%" height="120" role="presentation">
+  <defs>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#9ece6a" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0.22" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="120" rx="16" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footerClip)">
+    <path fill="url(#fWave1)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M 0 55 Q 300 20 600 55 T 1200 48 L 1200 120 L 0 120 Z;
+                M 0 48 Q 320 82 620 45 T 1200 58 L 1200 120 L 0 120 Z;
+                M 0 55 Q 300 20 600 55 T 1200 48 L 1200 120 L 0 120 Z" />
+    </path>
+    <path fill="url(#fWave2)">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite"
+        values="M 0 72 Q 280 95 580 65 T 1200 72 L 1200 120 L 0 120 Z;
+                M 0 65 Q 340 38 640 78 T 1200 62 L 1200 120 L 0 120 Z;
+                M 0 72 Q 280 95 580 65 T 1200 72 L 1200 120 L 0 120 Z" />
+    </path>
+    <text x="600" y="96" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="600" fill="#c0caf5">
+      Crafted with clean code &amp; curiosity · @nontapat48
+    </text>
+  </g>
+</svg>
